@@ -35,7 +35,7 @@ This is an open-source repository for all who want to learn front-end Developmen
   - [Useful](#useful)
   - [Learning](#learning)
   - [A11y](#a11y)
-  - [YouTube Channels](#youtube-channels)
+  - [YouTube Channels](#youtube-channels)F
   - [Blogs](#blogs)
     - [Hiring](#hiring)
   - [Podcasts](#podcasts)
@@ -561,6 +561,7 @@ This is an open-source repository for all who want to learn front-end Developmen
 - [Google maps API | Traversy](https://youtu.be/Zxf1mnP5zcw/) - Great YouTube tutorial on using the Google Maps APIs ![Free](https://img.shields.io/badge/-Free-brightgreen)
 - [OpenCage Geocoder](https://opencagedata.com/) - Free to use forward (lat/long to text) and reverse (text to lat/long) geocoding API ![Free](https://img.shields.io/badge/-Free-brightgreen)
 - [GeoJS](https://www.geojs.io/) - Free to use API for geolocation lookup by IP address ![Free](https://img.shields.io/badge/-Free-brightgreen)
+* [IPWho](https://www.ipwho.org) - IP geolocation API with country, city and timezone data for IPv4 and IPv6 addresses, with a free plan.
 
 **[⬆ back to top](#table-of-contents)**
 
