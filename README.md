@@ -463,6 +463,7 @@ This is an open-source repository for all who want to learn front-end Developmen
 - [Material Palette](https://www.materialpalette.com/) - Color palette generator for Material Design ![Free](https://img.shields.io/badge/-Free-brightgreen)
 - [Palettable](http://www.palettable.io/ED3E75-383838-D4D4D4) - Interactive color picker: creates a color scheme based on your preferences and palettes on the Internet ![Free](https://img.shields.io/badge/-Free-brightgreen)
 - [Paletton - The Color Scheme Designer](http://paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF) - Advanced tool for creating color schemes ![Free](https://img.shields.io/badge/-Free-brightgreen)
+- [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/) - Extract hex color values from a design reference photo in the browser. ![Free](https://img.shields.io/badge/-Free-brightgreen)
 - [Picular - Google, but for colors](https://picular.co/) - Primary color generator using Google's image search. ![Free](https://img.shields.io/badge/-Free-brightgreen)
 - [Pigment - Palette Generator](https://pigment.shapefactory.co/) - Generate color palettes based on lighting and pigment. ![Free](https://img.shields.io/badge/-Free-brightgreen)
 - [UI Gradients](https://uigradients.com/#Influenza) - Scroll through or pick from beautiful gradients, download JPG and copy CSS Code ![Free](https://img.shields.io/badge/-Free-brightgreen)
